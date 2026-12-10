@@ -4,3 +4,10 @@ Allow: /
 Sitemap: https://bashubb.com/sitemap.xml
 Sitemap: https://bashubb.com/shrink/sitemap.xml
 Sitemap: https://bashubb.com/TheBrainRace/sitemap.xml
+Sitemap: https://bashubb.com/TheMirrorly/sitemap.xml
+Sitemap: https://bashubb.com/wipe/sitemap.xml
+Sitemap: https://bashubb.com/ringbox/sitemap.xml
+Sitemap: https://bashubb.com/fala/sitemap.xml
+Sitemap: https://bashubb.com/tempo/sitemap.xml
+Sitemap: https://bashubb.com/idphoto/sitemap.xml
+Sitemap: https://bashubb.com/noffly/sitemap.xml
