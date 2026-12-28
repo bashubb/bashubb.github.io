@@ -157,4 +157,4 @@
 .tagline .w { opacity: 0.28; transition: opacity 700ms var(--ease); }
 .tagline .w.on { opacity: 1; }
 @media (max-width: 900px) { .s-hero .hero-title { font-size: 48px; } .tagline { font-size: 36px; } }
-@media (max-width: 480px) { .s-hero { padding-top: 128px; } .s-hero .hero-title { font-size: 36px; line-height: 40px; } .drift { gap: var(--s-100); margin-top: var(--s-600); max-width: 340px; margin-inline: auto; } .drift a, .drift a:nth-child(6) { width: 44px; } .cat { padding-top: var(--s-900); } .studio { padding-block: var(--s-900); } .tagline { font-size: 30px; line-height: 36px; } }
+@media (max-width: 480px) { .s-hero { padding-top: 128px; } .s-hero .hero-title { font-size: 36px; line-height: 40px; } .drift { gap: var(--s-100); margin-top: var(--s-600); max-width: 330px; padding-inline: 0; margin-inline: auto; } .drift a, .drift a:nth-child(6) { width: 44px; } .cat { padding-top: var(--s-900); } .studio { padding-block: var(--s-900); } .tagline { font-size: 30px; line-height: 36px; } }
