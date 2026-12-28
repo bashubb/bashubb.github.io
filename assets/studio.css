@@ -92,14 +92,8 @@
 .app.idea h3 { font-size: 30px; line-height: 36px; text-wrap: balance; }
 .app.idea p { margin-top: var(--s-200); }
 .app.idea .btn { margin-top: var(--s-400); }
-/* Coming soon: two half width cards, phone beside the words */
-.apps.soon { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.apps.soon .app .info { padding: var(--s-500) var(--s-400); }
-.apps.soon .app { flex-direction: row; }
-.apps.soon .app .shot { width: 46%; }
-.apps.soon .app h3 { font-size: 24px; line-height: 32px; }
-@media (max-width: 1080px) { .app.idea { grid-column: 1 / -1; } .apps, .apps.soon { grid-template-columns: repeat(2, minmax(0, 1fr)); } .apps.soon .app { flex-direction: column; } .apps.soon .app .shot { width: auto; } }
-@media (max-width: 600px) { .apps, .apps.soon { grid-template-columns: minmax(0, 1fr); gap: var(--s-400); } .app .shot { height: 320px; } .app .info { padding: var(--s-300); } }
+@media (max-width: 1080px) { .app.idea { grid-column: 1 / -1; } .apps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .apps { grid-template-columns: minmax(0, 1fr); gap: var(--s-400); } .app .shot { height: 360px; } .app .info { padding: var(--s-300); } }
 
 /* Studio */
 .studio { padding: 160px 0; }
@@ -163,4 +157,4 @@
 .tagline .w { opacity: 0.28; transition: opacity 700ms var(--ease); }
 .tagline .w.on { opacity: 1; }
 @media (max-width: 900px) { .s-hero .hero-title { font-size: 48px; } .tagline { font-size: 36px; } }
-@media (max-width: 480px) { .s-hero { padding-top: 128px; } .s-hero .hero-title { font-size: 36px; line-height: 40px; } .drift { gap: var(--s-200); margin-top: var(--s-600); max-width: 340px; margin-inline: auto; } .drift a, .drift a:nth-child(6) { width: 48px; } .cat { padding-top: var(--s-900); } .studio { padding-block: var(--s-900); } .tagline { font-size: 30px; line-height: 36px; } }
+@media (max-width: 480px) { .s-hero { padding-top: 128px; } .s-hero .hero-title { font-size: 36px; line-height: 40px; } .drift { gap: var(--s-100); margin-top: var(--s-600); max-width: 340px; margin-inline: auto; } .drift a, .drift a:nth-child(6) { width: 44px; } .cat { padding-top: var(--s-900); } .studio { padding-block: var(--s-900); } .tagline { font-size: 30px; line-height: 36px; } }
