@@ -12,3 +12,4 @@ Sitemap: https://bashubb.com/tempo/sitemap.xml
 Sitemap: https://bashubb.com/idphoto/sitemap.xml
 Sitemap: https://bashubb.com/noffly/sitemap.xml
 Sitemap: https://bashubb.com/cargoflow/sitemap.xml
+Sitemap: https://bashubb.com/littlemonk/sitemap.xml
